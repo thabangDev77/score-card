@@ -11,6 +11,20 @@ h3 {
     font-size: 1.5em;
 }
 
+button {
+    font-size: 1em;
+    color: rgb(6, 171, 241);
+    background-color: transparent;
+    cursor: pointer;
+    border: 1px solid rgb(70, 188, 242);
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: rgb(70, 188, 242);
+    color: white;
+}
+
 .container {
     border: 1px solid black;
     width: 500px;
@@ -42,9 +56,10 @@ h3 {
 
 .btn-points {
     padding: 8px;;
-    margin: 5px;
-    cursor: pointer;
-    border: 1px solid rgb(70, 188, 242);
-    border-radius: 5px;
-    color: rgb(6, 171, 241);
+    margin: 5px; 
+}
+
+#reset-btn {
+    padding: 10px 20px;
+    margin-top: 20px;
 }

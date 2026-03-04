@@ -11,22 +11,24 @@
             <h1>Score Board</h1>
         </header>
         <main class="container">
-            <div>
-                <h3>HOME</h3>
-                <div class="score-display" id="home-score">0</div>
-                <div class="points-btn-container">
-                    <button class="btn-points" id="home-one-point-btn" onclick="updateHomeScore(1)">+1</button>
-                    <button class="btn-points" id="home-two-points-btn" onclick="updateHomeScore(2)">+2</button>
-                    <button class="btn-points" id="home-three-points-btn" onclick="updateHomeScore(3)">+3</button>
+            <div class="score-container">
+                <div>
+                    <h3>HOME</h3>
+                    <div class="score-display" id="home-score">0</div>
+                    <div class="points-btn-container">
+                        <button class="btn-points" id="home-one-point-btn" onclick="updateHomeScore(1)">+1</button>
+                        <button class="btn-points" id="home-two-points-btn" onclick="updateHomeScore(2)">+2</button>
+                        <button class="btn-points" id="home-three-points-btn" onclick="updateHomeScore(3)">+3</button>
+                    </div>
                 </div>
-            </div>
-            <div>
-                <h3>GUEST</h3>
-                <div class="score-display" id="guest-score">0</div>
-                <div class="points-btn-container">
-                    <button class="btn-points" id="guest-one-point-btn" onclick="updateGuestScore(1)">+1</button>
-                    <button class="btn-points" id="guest-two-points-btn" onclick="updateGuestScore(2)">+2</button>
-                    <button class="btn-points" id="guest-three-points-btn" onclick="updateGuestScore(3)">+3</button>
+                <div>
+                    <h3>GUEST</h3>
+                    <div class="score-display" id="guest-score">0</div>
+                    <div class="points-btn-container">
+                        <button class="btn-points" id="guest-one-point-btn" onclick="updateGuestScore(1)">+1</button>
+                        <button class="btn-points" id="guest-two-points-btn" onclick="updateGuestScore(2)">+2</button>
+                        <button class="btn-points" id="guest-three-points-btn" onclick="updateGuestScore(3)">+3</button>
+                    </div>
                 </div>
             </div>
             <button onclick="resetScores()">Reset Scores</button>

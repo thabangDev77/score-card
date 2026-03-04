@@ -12,15 +12,19 @@ h3 {
 }
 
 .container {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
     border: 1px solid black;
     width: 500px;
     margin: 20px auto;
     padding: 20px;
     border-radius: 20px;
     background-color: rgb(17, 103, 134);
+}
+
+.score-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
 }
 
 .score-display {

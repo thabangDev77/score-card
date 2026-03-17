@@ -21,21 +21,37 @@ function pauseGame() {
     startBtn.textContent = "RESUME";
 }
 
-function updateHomeScore(points) {
+// function updateHomeScore(points) {
+//     const currentHomeScore = parseInt(getHomeScore.textContent);
+//     if (gameStarted) {
+//         getHomeScore.textContent = currentHomeScore + points;
+//     }
+//     scoreLeader();
+
+// }
+// function updateGuestScore(points) {
+//     const currentGuestScore = parseInt(getGuestScore.textContent);
+//     if (gameStarted) {
+//         getGuestScore.textContent = currentGuestScore + points;
+//     }
+//     scoreLeader();
+// }
+
+function updateScore(team, points) {
+    const currentGuestScore = parseInt(getGuestScore.textContent);
     const currentHomeScore = parseInt(getHomeScore.textContent);
+
     if (gameStarted) {
-        getHomeScore.textContent = currentHomeScore + points;
+        if (team === "home") {
+            getHomeScore.textContent = currentHomeScore + points;
+        } else {
+            getGuestScore.textContent = currentGuestScore + points;
+        }
     }
-    scoreLeader();
+
+    scoreLeader()
 }
 
-function updateGuestScore(points) {
-    const currentGuestScore = parseInt(getGuestScore.textContent);
-    if (gameStarted) {
-        getGuestScore.textContent = currentGuestScore + points;
-    }
-    scoreLeader();
-}
 
 function resetScores() {
     getHomeScore.textContent = 0;

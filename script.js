@@ -40,9 +40,10 @@ function resetScores() {
     getHomeScore.textContent = 0;
     getGuestScore.textContent = 0;
     gameStarted = false;
-    startBtn.disabled = false;
-    startBtn.style.backgroundColor = "";
-    pauseBtn.disabled = true;
+    pauseBtn.style.backgroundColor = "grey";
+    startBtn.textContent = "START"
+    startBtn.style.backgroundColor = "#18d935";
+
     scoreLeader();
 }
 

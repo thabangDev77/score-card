@@ -7,15 +7,18 @@ const getGuestScore = document.getElementById("guest-score");
 const getHomeScore = document.getElementById("home-score");
 
 function startGame() {
-    if (!gameStarted) {
-        gameStarted = true;
-        startBtn.disabled = true;
-        startBtn.style.backgroundColor = "green";
-        pauseBtn.disabled = false;
-    }
+    gameStarted = true;
+    startBtn.style.backgroundColor = "green";
+    pauseBtn.style.backgroundColor = "orange";
+    startBtn.textContent = "START"
 }
 
-
+function pauseGame() {
+    gameStarted = false;
+    startBtn.style.backgroundColor = "#39eeee";
+    pauseBtn.style.backgroundColor = "grey";
+    startBtn.textContent = "RESUME";
+}
 
 function updateHomeScore(points) {
     const currentHomeScore = parseInt(getHomeScore.textContent);

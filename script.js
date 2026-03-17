@@ -1,6 +1,21 @@
+const startBtn = document.getElementById("start-btn");
+const pauseBtn = document.getElementById("pause-btn");
+
+let gameStarted = false;
 
 const getGuestScore = document.getElementById("guest-score");
 const getHomeScore = document.getElementById("home-score");
+
+function startGame() {
+    if (!gameStarted) {
+        gameStarted = true;
+        startBtn.disabled = true;
+        startBtn.style.backgroundColor = "green";
+        pauseBtn.disabled = false;
+    }
+}
+
+
 
 function updateHomeScore(points) {
     const currentHomeScore = parseInt(getHomeScore.textContent);
@@ -17,6 +32,10 @@ function updateGuestScore(points) {
 function resetScores() {
     getHomeScore.textContent = 0;
     getGuestScore.textContent = 0;
+    gameStarted = false;
+    startBtn.disabled = false;
+    startBtn.style.backgroundColor = "";
+    pauseBtn.disabled = true;
     scoreLeader();
 }
 

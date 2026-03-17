@@ -19,13 +19,17 @@ function startGame() {
 
 function updateHomeScore(points) {
     const currentHomeScore = parseInt(getHomeScore.textContent);
-    getHomeScore.textContent = currentHomeScore + points;
+    if (gameStarted) {
+        getHomeScore.textContent = currentHomeScore + points;
+    }
     scoreLeader();
 }
 
 function updateGuestScore(points) {
     const currentGuestScore = parseInt(getGuestScore.textContent);
-    getGuestScore.textContent = currentGuestScore + points;
+    if (gameStarted) {
+        getGuestScore.textContent = currentGuestScore + points;
+    }
     scoreLeader();
 }
 

@@ -2,6 +2,7 @@ const startBtn = document.getElementById("start-btn");
 const pauseBtn = document.getElementById("pause-btn");
 
 let gameStarted = false;
+pauseBtn.style.backgroundColor = "grey";
 
 const getGuestScore = document.getElementById("guest-score");
 const getHomeScore = document.getElementById("home-score");
@@ -10,7 +11,7 @@ function startGame() {
     gameStarted = true;
     startBtn.style.backgroundColor = "green";
     pauseBtn.style.backgroundColor = "orange";
-    startBtn.textContent = "START"
+    startBtn.textContent = "In PLAY"
 }
 
 function pauseGame() {

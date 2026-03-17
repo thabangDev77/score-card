@@ -35,9 +35,9 @@ button:hover {
 }
 
 .game-control button {
-    width: 100px;
+    width: 120px;
     border-radius: 20px;
-    margin: 0 10px;
+    margin: 0 5px;
     padding: 10px 20px;
     color: black;
     font-weight: bold;

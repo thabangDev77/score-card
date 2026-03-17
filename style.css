@@ -25,6 +25,15 @@ button:hover {
     color: white;
 }
 
+.game-control {
+    padding: 10px;
+    width: 300px;
+    margin: 0 auto 20px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: rgb(71, 130, 125);
+}
+
 .container {
     border: 1px solid black;
     width: 500px;
